@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "807296632148",
+    "project_id": "directorio-comercial-engomate",
+    "storage_bucket": "directorio-comercial-engomate.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:807296632148:android:b9fcbbb8ef221565c8b4c1",
+        "android_client_info": {
+          "package_name": "com.example.directorio_comercial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf8euyA6VFbnA4w9HuDfZgt4PkGKjkCMQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

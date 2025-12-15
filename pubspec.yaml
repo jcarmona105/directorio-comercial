@@ -1,0 +1,54 @@
+name: directorio_comercial
+description: Un directorio comercial responsivo.
+
+# El siguiente valor previene que el paquete se publique accidentalmente.
+publish_to: 'none'
+
+# Versión de la aplicación
+version: 1.0.0+1
+
+environment:
+  # Rango de SDK de Dart compatible con Flutter 3.x y versiones modernas
+  sdk: '>=3.0.0 <4.0.0'
+
+# ==================================
+# 📦 DEPENDENCIAS DE PRODUCCIÓN (APLICACIÓN)
+# ==================================
+dependencies:
+  # Base de Flutter
+  flutter:
+    sdk: flutter
+
+  # Íconos de estilo iOS (Cupertino)
+  cupertino_icons: ^1.0.6 
+  
+  # Necesario para abrir enlaces (Llamar, Mapa, WhatsApp)
+  url_launcher: ^6.2.5 
+  
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.0.1
+  cloud_firestore: ^6.0.0
+  firebase_storage: ^13.0.4
+
+  image_picker: ^0.8.8+7  # o la última que soporte tu versión de Flutter
+  uuid: ^3.0.7            # para generar IDs únicas
+
+
+# ==================================
+# 🧪 DEPENDENCIAS DE DESARROLLO (PRUEBAS Y LINTS)
+# ==================================
+dev_dependencies: # <--- ¡Clave: debe ser dev_dependencies: sin indentación!
+  # Conjunto de reglas de análisis recomendadas
+  flutter_lints: ^6.0.0
+  flutter_test: # Necesario para pruebas de widget
+    sdk: flutter
+
+# ==================================
+# 🎨 CONFIGURACIÓN DE FLUTTER
+# ==================================
+flutter:
+  uses-material-design: true
+
+  # Rutas a tus imágenes
+  assets:
+    - assets/images/
